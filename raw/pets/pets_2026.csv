@@ -14,7 +14,7 @@ Production,ENI UK LIMITED,PRA/304,CONWY,110/12a,,,,,Consent to Locate a Permanen
 Production,ENI UK LIMITED,PRA/304,CONWY,110/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1192/2,2026-09-21,2012-05-10,,Completed (Approved),2026-09-30
 Production,ENI UK LIMITED,PRA/304,CONWY,110/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1192/3,2026-10-06,2012-05-10,,Completed (Approved),2026-10-14
 Production,ENI UK LIMITED,PRA/304,CONWY,110/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1192/4,2026-11-02,2012-05-10,,Completed (Approved),2026-11-13
-Pipeline,SERICA ENERGY MISTRAL LIMITED,PLA/875,,21/30f,21/30e,,PL6001,Infield Pipeline,Consent to Locate a Pipeline or Cable System,CL/1224/2,2026-07-09,2022-05-01,,Decision,
+Pipeline,SERICA ENERGY MISTRAL LIMITED,PLA/875,,21/30f,21/30e,,PL6001,Infield Pipeline,Consent to Locate a Pipeline or Cable System,CL/1224/2,2026-07-09,2022-05-01,,Completed (Rejected),2026-12-03
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/88,CLYDE,30/17,,,,,Consent to Locate a Permanent/Fixed Installation,CL/131/4,2026-02-12,1987-01-01,,Surrendered,2026-02-25
 Drilling,CB&I ASSET SOLUTIONS LIMITED,DRA/931,GANNET E,21/30c,,Stena Don,,,Consent to Locate a Permanent/Fixed Structure,CL/1314/1,2026-09-21,2022-12-20,,Completed (Approved),2026-09-28
 Production,PERENCO UK LIMITED,PRA/265,HOTON,48/7b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1336/4,2026-01-30,2001-01-01,,Completed (Approved),2026-03-20
@@ -46,8 +46,8 @@ Production,PETRODEC UK LIMITED,PRA/332,WENLOCK,49/12a,,,,,Consent to Locate a Pe
 Production,PETRODEC UK LIMITED,PRA/332,WENLOCK,49/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1502/7,2026-07-03,2007-01-01,,Completed (Approved),2026-07-03
 Production,PETRODEC UK LIMITED,PRA/334,GARROW,42/25a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1503/3,2026-05-12,2007-01-01,,Completed (Approved),2026-06-08
 Production,PETRODEC UK LIMITED,PRA/333,KILMAR,43/22a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1504/3,2026-06-02,2006-01-01,,Completed (Approved),2026-06-26
-Pipeline,SERICA ENERGY CHINOOK LIMITED,PLA/1109,,21/30,21/30,,PL6603,Infield Pipeline System (Pipelines / Umbilicals / Cables),Consent to Locate a Pipeline or Cable System,CL/1516/1,2026-07-01,2025-04-01,,Decision,
-Pipeline,SERICA ENERGY CHINOOK LIMITED,PLA/1128,,21/30i,21/30g,,PL6612,Infield Pipeline System (Pipelines / Umbilicals / Cables),Consent to Locate a Pipeline or Cable System,CL/1543/1,2026-07-01,2025-06-15,,Decision,
+Pipeline,SERICA ENERGY CHINOOK LIMITED,PLA/1109,,21/30,21/30,,PL6603,Infield Pipeline System (Pipelines / Umbilicals / Cables),Consent to Locate a Pipeline or Cable System,CL/1516/1,2026-07-01,2025-04-01,,Completed (Rejected),2026-12-03
+Pipeline,SERICA ENERGY CHINOOK LIMITED,PLA/1128,,21/30i,21/30g,,PL6612,Infield Pipeline System (Pipelines / Umbilicals / Cables),Consent to Locate a Pipeline or Cable System,CL/1543/1,2026-07-01,2025-06-15,,Completed (Rejected),2026-12-03
 Production,PETRODEC UK LIMITED,PRA/340,TRENT,43/24a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1557/3,2026-03-17,1996-07-04,,Completed (Approved),2026-03-24
 Standalone,NET ZERO NORTH SEA STORAGE LIMITED,SA/2201,,43/21,,,,,Consent to Locate an Other Operation,CL/1566/1,2026-04-13,2025-08-15,2026-11-30,Completed (Approved),2026-04-22
 Well Intervention,ENI UK LIMITED,WIA/1770,HAMILTON EAST,110/13,,Ensco 120,,,Consent to Locate a Mobile Vessel,CL/1567/1,2026-06-07,2025-10-15,2026-11-30,Completed (Approved),2026-06-11
@@ -132,7 +132,7 @@ Well Intervention,ENI UK LIMITED,WIA/2021,DOUGLAS,110/13,,Valaris 72,,,Consent t
 Pipeline,ADURA OPERATIONS LIMITED,PLA/1179,,211/13,211/14,,PL6792,Infield Pipeline,Consent to Locate a Pipeline or Cable System,CL/1645/0,2026-06-08,2026-07-29,,Completed (Approved),2026-07-27
 Well Intervention,PERENCO UK LIMITED,WIA/2008,LEMAN SOUTH,53/02A,,Haeva,,,Consent to Locate a Mobile Installation,CL/1646/0,2026-06-10,2026-07-15,2026-09-30,Completed (Approved),2026-07-23
 Standalone,PERENCO UK LIMITED,SA/2402,,53/02a,,,,,Consent to Locate an Other Operation,CL/1647/0,2026-06-10,2026-07-15,2031-07-15,Completed (Approved),2026-07-23
-Standalone,PERENCO UK LIMITED,SA/2402,,53/02a,,,,,Consent to Locate an Other Operation,CL/1647/1,2026-12-02,2026-07-15,,Submitted,
+Standalone,PERENCO UK LIMITED,SA/2402,,53/02a,,,,,Consent to Locate an Other Operation,CL/1647/1,2026-12-02,2026-07-15,,Decision,
 Well Intervention,ADURA OPERATIONS LIMITED,WIA/2013,GANNET F,21/30,,Stena Don,,,Consent to Locate a Mobile Installation,CL/1648/0,2026-06-11,2026-08-28,2026-12-31,Completed (Approved),2026-08-12
 Well Intervention,ADURA OPERATIONS LIMITED,WIA/2013,GANNET F,21/30,,Stena Don,,,Consent to Locate a Mobile Installation,CL/1648/1,2026-11-19,2026-08-28,2027-02-28,Completed (Approved),2026-11-23
 Standalone,LIVERPOOL BAY CCS LIMITED,SA/2371,,110/13b,,,,,Consent to Locate a Permanent/Fixed Structure,CL/1649/0,2026-06-12,2026-09-01,,Completed (Approved),2026-09-04
@@ -181,8 +181,8 @@ Drilling,PREMIER OIL UK LIMITED,DRA/1185,VARADERO,28/09a,,"Paul B. Loyd, Jnr",,,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1169,NEP Expansion – Phase 1,42/25,,Noble Intrepid,,,Consent to Locate a Mobile Installation,CL/1682/0,2026-10-09,2026-11-20,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1169,NEP Expansion – Phase 1,42/25,,Noble Intrepid,,,Consent to Locate a Permanent/Fixed Structure,CL/1683/0,2026-10-09,2026-11-20,,Submitted,
 Pipeline,NET ZERO NORTH SEA STORAGE LIMITED,PLA/1120,,40/15,42/25,,PL6549,Export Pipeline,Consent to Locate a Permanent/Fixed Structure,CL/1684/0,2026-10-28,2027-01-01,,Submitted,
-Production,PERENCO UK LIMITED,PRA/31,RAVENSPURN N[pt.of RAVENSPURN],43/26a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1685/0,2026-11-03,2026-12-01,,Completed (Approved),2026-12-01
-Production,PERENCO UK LIMITED,PRA/31,RAVENSPURN N[pt.of RAVENSPURN],43/26a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1685/1,2026-12-01,2026-12-01,,Completed (Rejected),2026-12-02
+Production,PERENCO UK LIMITED,PRA/31,RAVENSPURN N[pt.of RAVENSPURN],43/26a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1685/0,2026-11-03,2026-12-01,,Surrendered,2026-12-01
+Production,PERENCO UK LIMITED,PRA/31,RAVENSPURN N[pt.of RAVENSPURN],43/26a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1685/1,2026-12-01,2026-12-01,,Surrendered,2026-12-02
 Drilling,ADURA OPERATIONS LIMITED,DRA/1209,ROSEBANK,213/27a,,Deepsea Atlantic,,,Consent to Locate a Mobile Installation,CL/1686/0,2026-11-20,2026-12-22,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1173,NEP - Phase 1; Endurance Store,42/25,,Noble Intrepid,,,Consent to Locate a Mobile Installation,CL/1687/0,2026-11-24,2027-01-10,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1173,NEP - Phase 1; Endurance Store,42/25,,Noble Intrepid,,,Consent to Locate a Permanent/Fixed Structure,CL/1688/0,2026-11-24,2027-01-10,,Submitted,
@@ -254,13 +254,13 @@ Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Perma
 Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/872/33,2026-06-04,1995-05-03,,Completed (Approved),2026-07-29
 Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/872/34,2026-08-26,1995-05-03,,Completed (Approved),2026-09-03
 Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/872/35,2026-11-02,1995-05-03,,Completed (Approved),2026-11-17
-Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/872/36,2026-11-27,1995-05-03,,Submitted,
+Production,ENI UK LIMITED,PRA/164,HAMILTON,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/872/36,2026-11-27,1995-05-03,,Decision,
 Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/19,2026-03-19,1995-05-06,,Completed (Approved),2026-03-31
 Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/20,2026-04-13,1995-05-06,,Completed (Approved),2026-04-30
 Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/21,2026-06-04,1995-05-06,,Completed (Approved),2026-07-29
 Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/22,2026-08-26,1995-05-06,,Completed (Approved),2026-09-03
 Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/23,2026-11-02,1995-05-06,,Completed (Approved),2026-11-17
-Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/24,2026-11-27,1995-05-06,,Submitted,
+Production,ENI UK LIMITED,PRA/162,HAMILTON NORTH,110/13b,,,,,Consent to Locate a Permanent/Fixed Installation,CL/876/24,2026-11-27,1995-05-06,,Decision,
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Consent to Locate a Permanent/Fixed Installation,CL/99/11,2026-02-12,1999-09-01,,Completed (Approved),2026-02-20
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Consent to Locate a Permanent/Fixed Installation,CL/99/12,2026-05-19,1999-09-01,,Completed (Approved),2026-05-21
 Production,INEOS UK SNS LIMITED,PRA/119,BREAGH,42/13a,,,,,Chemical Permit,CP/1/24,2026-04-20,2012-10-31,,Surrendered,2026-04-23
@@ -332,6 +332,7 @@ Production,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,PRA/210,CULZEAN,22/25a,,,,,
 Production,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,PRA/210,CULZEAN,22/25a,,,,,Chemical Permit,CP/1654/47,2026-03-24,2018-07-01,,Completed (Approved),2026-03-26
 Production,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,PRA/210,CULZEAN,22/25a,,,,,Chemical Permit,CP/1654/48,2026-07-30,2018-07-01,,Completed (Approved),2026-08-04
 Production,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,PRA/210,CULZEAN,22/25a,,,,,Chemical Permit,CP/1654/49,2026-11-06,2018-07-01,,Completed (Approved),2026-11-23
+Production,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,PRA/210,CULZEAN,22/25a,,,,,Chemical Permit,CP/1654/50,2026-12-02,2018-07-01,,Submitted,
 Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Chemical Permit,CP/169/64,2026-01-20,2013-12-05,,Completed (Approved),2026-02-05
 Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Chemical Permit,CP/169/65,2026-02-20,2013-12-05,,Completed (Approved),2026-02-25
 Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Chemical Permit,CP/169/66,2026-04-27,2013-12-05,,Completed (Approved),2026-05-05
@@ -593,6 +594,7 @@ Well Intervention,ADURA OPERATIONS LIMITED,WIA/1894,NELSON,22/11,,,,,Chemical Pe
 Pipeline,ADURA OPERATIONS LIMITED,PLA/1172,,213/27,206/13,,PL6570,Export Pipeline,Chemical Permit,CP/3750/1,2026-04-09,2025-12-01,2027-04-01,Completed (Approved),2026-05-08
 Pipeline,ADURA OPERATIONS LIMITED,PLA/1172,,213/27,206/13,,PL6570,Export Pipeline,Chemical Permit,CP/3750/2,2026-07-03,2025-12-01,2027-04-01,Completed (Approved),2026-07-15
 Pipeline,ADURA OPERATIONS LIMITED,PLA/1172,,213/27,206/13,,PL6570,Export Pipeline,Chemical Permit,CP/3750/3,2026-09-07,2025-12-01,2027-04-01,Completed (Approved),2026-09-18
+Pipeline,ADURA OPERATIONS LIMITED,PLA/1172,,213/27,206/13,,PL6570,Export Pipeline,Chemical Permit,CP/3750/4,2026-12-03,2025-12-01,,Submitted,
 Production,ADURA OPERATIONS LIMITED,PRA/351,VICTORY,207/01a,,,,,Chemical Permit,CP/3751/2,2026-11-12,2025-12-01,,Completed (Approved),2026-12-01
 Drilling,ADURA OPERATIONS LIMITED,DRA/1137,SHEARWATER,22/30b,,Valaris 121,,,Chemical Permit,CP/3755/1,2026-01-29,2025-12-01,2026-05-31,Completed (Approved),2026-02-10
 Drilling,ADURA OPERATIONS LIMITED,DRA/1137,SHEARWATER,22/30b,,Valaris 121,,,Chemical Permit,CP/3755/2,2026-02-18,2025-12-01,2026-05-31,Completed (Approved),2026-02-20
@@ -1077,7 +1079,7 @@ Well Intervention,LIVERPOOL BAY CCS LIMITED,WIA/2030,DOUGLAS,110/13b,,,,,Chemica
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1176,CYGNUS,44/12a,,Valaris Norway,,,Chemical Permit,CP/3984/0,2026-06-12,2026-08-15,2027-03-31,Completed (Approved),2026-07-24
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1176,CYGNUS,44/12a,,Valaris Norway,,,Chemical Permit,CP/3984/1,2026-11-17,2026-08-15,2027-05-31,Completed (Approved),2026-12-01
 Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1182,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,Chemical Permit,CP/3985/0,2026-06-17,2026-11-01,2027-08-31,Completed (Approved),2026-10-08
-Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1182,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,Chemical Permit,CP/3985/1,2026-12-01,2026-11-01,,Submitted,
+Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1182,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,Chemical Permit,CP/3985/1,2026-12-01,2026-11-01,2027-08-31,Completed (Approved),2026-12-03
 Production,THREE60 OPERATIONS SERVICES LIMITED,PRA/372,FULMAR,30/16,,,,,Chemical Permit,CP/3986/0,2026-06-18,1982-02-01,,Completed (Approved),2026-07-01
 Production,THREE60 OPERATIONS SERVICES LIMITED,PRA/372,FULMAR,30/16,,,,,Chemical Permit,CP/3986/1,2026-07-14,1982-02-01,,Completed (Approved),2026-09-21
 Production,THREE60 OPERATIONS SERVICES LIMITED,PRA/372,FULMAR,30/16,,,,,Chemical Permit,CP/3986/2,2026-11-16,1982-02-01,,Submitted,
@@ -1126,7 +1128,7 @@ Well Intervention,EXCEED TORRIDON LIMITED,WIA/2033,TEAL SOUTH,21/25,,Well Enhanc
 Well Intervention,ADURA OPERATIONS LIMITED,WIA/2025,PENGUIN WEST,211/13,,Stena Don,,,Chemical Permit,CP/4001/0,2026-07-10,2027-01-01,2027-06-30,Completed (Approved),2026-09-09
 Well Intervention,ITHACA ENERGY (UK) LIMITED,WIA/2032,COOK,21/20,,Well Enhancer,,,Chemical Permit,CP/4002/0,2026-07-10,2026-08-16,2026-12-31,Completed (Approved),2026-07-29
 Production,ADURA OPERATIONS LIMITED,PRA/357,JACKDAW,30/02,,,,,Chemical Permit,CP/4003/0,2026-07-13,2026-09-10,,Completed (Approved),2026-10-21
-Production,ADURA OPERATIONS LIMITED,PRA/357,JACKDAW,30/02,,,,,Chemical Permit,CP/4003/1,2026-11-18,2026-09-10,,Submitted,
+Production,ADURA OPERATIONS LIMITED,PRA/357,JACKDAW,30/02,,,,,Chemical Permit,CP/4003/1,2026-11-18,2026-09-10,,Decision,
 Well Intervention,EXCEED TORRIDON LIMITED,WIA/2034,GUILLEMOT A,21/25,,Well Enhancer,,,Chemical Permit,CP/4004/0,2026-07-17,2026-08-15,2026-10-31,Completed (Approved),2026-08-14
 Well Intervention,EXCEED TORRIDON LIMITED,WIA/2034,GUILLEMOT A,21/25,,Well Enhancer,,,Chemical Permit,CP/4004/1,2026-09-01,2026-09-15,2026-10-31,Completed (Approved),2026-09-04
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1194,CAPTAIN,13/22a,,,,,Chemical Permit,CP/4005/0,2026-07-21,2026-09-01,2027-03-31,Completed (Approved),2026-08-24
@@ -1178,7 +1180,7 @@ Well Intervention,NEO NEXT+ ENERGY E&P UK LIMITED,WIA/2042,FRANKLIN,29/5b,,,,,Ch
 Well Intervention,PERENCO UK LIMITED,WIA/2067,EXCALIBUR,48/17,,Haeva,,,Chemical Permit,CP/4036/0,2026-09-11,2026-10-09,2027-01-31,Completed (Approved),2026-10-08
 Well Intervention,PERENCO UK LIMITED,WIA/2067,EXCALIBUR,48/17,,Haeva,,,Chemical Permit,CP/4036/1,2026-10-20,2026-10-09,2027-01-31,Completed (Approved),2026-10-28
 Drilling,ENQUEST HEATHER LIMITED,DRA/1210,MAGNUS,211/12,,,,,Chemical Permit,CP/4037/0,2026-09-11,2026-10-13,2027-03-31,Completed (Approved),2026-11-19
-Drilling,ENQUEST HEATHER LIMITED,DRA/1210,MAGNUS,211/12,,,,,Chemical Permit,CP/4037/1,2026-12-01,2026-10-13,,Submitted,
+Drilling,ENQUEST HEATHER LIMITED,DRA/1210,MAGNUS,211/12,,,,,Chemical Permit,CP/4037/1,2026-12-01,2026-10-13,2027-03-31,Completed (Approved),2026-12-03
 Decommissioning,PETRODEC UK LIMITED,DCA/282,LEMAN [PERENCO][pt. of LEMAN],49/27J,,,,,Chemical Permit,CP/4038/0,2026-09-14,2026-10-11,2026-12-31,Completed (Approved),2026-10-09
 Drilling,ADURA OPERATIONS LIMITED,DRA/1181,GANNET F,21/30,,Stena Don,,,Chemical Permit,CP/4039/0,2026-09-15,2026-11-01,2027-03-28,Completed (Approved),2026-11-12
 Well Intervention,ITHACA ENERGY (UK) LIMITED,WIA/2066,ERSKINE,23/26b,,,,,Chemical Permit,CP/4040/0,2026-09-15,2027-01-01,2027-12-31,Completed (Approved),2026-10-09
@@ -1201,7 +1203,7 @@ Well Intervention,PERENCO UK LIMITED,WIA/2101,INDEFATIGABLE [PERENCO],49/18,,,,,
 Well Intervention,PERENCO UK LIMITED,WIA/2103,PICKERILL,48/12,,,,,Chemical Permit,CP/4053/0,2026-10-02,2026-11-01,,Submitted,
 Well Intervention,PERENCO UK LIMITED,WIA/2104,HOTON,48/07,,,,,Chemical Permit,CP/4054/0,2026-10-02,2026-11-01,,Submitted,
 Drilling,PREMIER OIL UK LIMITED,DRA/1185,VARADERO,28/09a,,"Paul B. Loyd, Jnr",,,Chemical Permit,CP/4055/0,2026-10-06,2026-12-01,2027-06-30,Completed (Approved),2026-11-23
-Well Intervention,CHRYSAOR LIMITED,WIA/2092,EVEREST,22/10,,,,,Chemical Permit,CP/4056/0,2026-10-07,2027-01-01,,Submitted,
+Well Intervention,CHRYSAOR LIMITED,WIA/2092,EVEREST,22/10,,,,,Chemical Permit,CP/4056/0,2026-10-07,2027-01-01,2027-12-31,Completed (Approved),2026-12-03
 Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,Chemical Permit,CP/4057/0,2026-10-07,2026-11-11,2027-06-30,Completed (Approved),2026-11-05
 Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,Chemical Permit,CP/4057/1,2026-11-18,2026-11-11,2027-06-30,Completed (Approved),2026-11-23
 Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,Chemical Permit,CP/4057/2,2026-11-26,2026-11-11,2027-06-30,Completed (Approved),2026-11-26
@@ -1212,24 +1214,25 @@ Drilling,NEO NEXT+ ENERGY E&P UK LIMITED,DRA/1206,ELGIN,22/30c,,Shelf Drilling F
 Drilling,NEO NEXT+ ENERGY E&P UK LIMITED,DRA/1206,ELGIN,22/30c,,Shelf Drilling Fortress,,,Chemical Permit,CP/4061/1,2026-11-24,2026-11-18,,Submitted,
 Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2054,CLAIR-PHASE 1 [Part of CLAIR],206/8,,,,,Chemical Permit,CP/4062/0,2026-10-19,2027-01-01,2027-12-31,Completed (Approved),2026-11-23
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2076,AUK,30/16,,,,,Chemical Permit,CP/4063/0,2026-10-20,2027-01-01,2027-12-31,Completed (Approved),2026-11-05
+Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2076,AUK,30/16,,Havila Phoenix,,,Chemical Permit,CP/4063/1,2026-12-02,2027-01-01,,Submitted,
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2078,CLYDE,30/17,,,,,Chemical Permit,CP/4064/0,2026-10-20,2027-01-01,2027-12-31,Completed (Approved),2026-11-05
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2084,TARTAN,15/16,,,,,Chemical Permit,CP/4065/0,2026-10-20,2027-01-01,2027-12-31,Completed (Approved),2026-11-05
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2083,SALTIRE,15/17,,,,,Chemical Permit,CP/4066/0,2026-10-20,2027-01-01,2027-12-31,Completed (Approved),2026-11-17
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2085,BEATRICE,11/30a,,,,,Chemical Permit,CP/4067/0,2026-10-20,2027-01-01,2027-12-31,Completed (Approved),2026-10-27
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2081,PIPER,15/17,,Seven Kestrel,,,Chemical Permit,CP/4068/0,2026-10-20,2027-01-01,,Submitted,
 Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2053,ANDREW,16/28a,,,,,Chemical Permit,CP/4069/0,2026-10-21,2027-01-01,2027-05-31,Completed (Approved),2026-11-05
-Well Intervention,NEO NEXT + ENERGY NORTH SEA LIMITED,WIA/2079,FULMAR,30/16,,,,,Chemical Permit,CP/4070/0,2026-10-22,2027-01-01,,Submitted,
+Well Intervention,NEO NEXT + ENERGY NORTH SEA LIMITED,WIA/2079,FULMAR,30/16,,,,,Chemical Permit,CP/4070/0,2026-10-22,2027-01-01,2027-12-31,Completed (Approved),2026-12-03
 Well Intervention,CNR INTERNATIONAL (U.K.) LIMITED,WIA/2071,TIFFANY,16/17,,,,,Chemical Permit,CP/4071/0,2026-10-22,2027-01-01,2027-12-31,Completed (Approved),2026-11-17
 Well Intervention,CNR INTERNATIONAL (U.K.) LIMITED,WIA/2071,TIFFANY,16/17,,,,,Chemical Permit,CP/4071/1,2026-11-24,2027-01-01,,Submitted,
 Well Intervention,INEOS E&P (UK) LIMITED,WIA/2069,BREAGH,42/13a,,Valaris 122,,,Chemical Permit,CP/4072/0,2026-10-23,2026-12-31,2027-03-17,Completed (Approved),2026-11-25
-Well Intervention,INEOS E&P (UK) LIMITED,WIA/2069,BREAGH,42/13a,,Valaris 122,,,Chemical Permit,CP/4072/1,2026-12-01,2026-12-15,,Submitted,
+Well Intervention,INEOS E&P (UK) LIMITED,WIA/2069,BREAGH,42/13a,,Valaris 122,,,Chemical Permit,CP/4072/1,2026-12-01,2026-12-15,2027-03-17,Completed (Approved),2026-12-03
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2077,CLAYMORE,14/19,,,,,Chemical Permit,CP/4073/0,2026-10-23,2027-01-01,2027-12-31,Completed (Approved),2026-11-26
 Well Intervention,CHRYSAOR NORTH SEA LIMITED,WIA/2096,FLEMING,22/05b,,,,,Chemical Permit,CP/4074/0,2026-10-26,2027-01-01,2027-12-31,Completed (Approved),2026-11-25
 Drilling,ADURA OPERATIONS LIMITED,DRA/1215,MARINER,9/11a,,,,,Chemical Permit,CP/4075/0,2026-10-27,2026-11-24,2027-06-30,Completed (Approved),2026-11-26
-Well Intervention,CNOOC PETROLEUM EUROPE LIMITED,WIA/2090,SCOTT,15/22,,,,,Chemical Permit,CP/4076/0,2026-10-28,2027-01-01,,Submitted,
+Well Intervention,CNOOC PETROLEUM EUROPE LIMITED,WIA/2090,SCOTT,15/22,,,,,Chemical Permit,CP/4076/0,2026-10-28,2027-01-01,2027-12-31,Completed (Approved),2026-12-03
 Well Intervention,CNOOC PETROLEUM EUROPE LIMITED,WIA/2088,BUZZARD,20/6a,,,,,Chemical Permit,CP/4077/0,2026-10-28,2027-01-01,,Submitted,
 Well Intervention,CNOOC PETROLEUM EUROPE LIMITED,WIA/2089,GOLDEN EAGLE,20/01,,,,,Chemical Permit,CP/4078/0,2026-10-28,2027-01-01,2027-12-31,Completed (Approved),2026-11-25
-Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2057,MUNGO,22/20A,,,,,Chemical Permit,CP/4079/0,2026-10-29,2027-01-01,,Decision,
+Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2057,MUNGO,22/20A,,,,,Chemical Permit,CP/4079/0,2026-10-29,2027-01-01,2027-12-31,Completed (Approved),2026-12-03
 Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2056,MARNOCK [pt. of MARNOCK-SKUA],22/24a,,,,,Chemical Permit,CP/4080/0,2026-10-29,2027-01-01,2027-12-31,Completed (Approved),2026-11-12
 Well Intervention,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,WIA/2043,CULZEAN,22/25a,,,,,Chemical Permit,CP/4081/0,2026-10-30,2027-01-01,2027-12-31,Completed (Approved),2026-11-25
 Decommissioning,ADURA OPERATIONS LIMITED,DCA/320,NELSON,22/11,,,,,Chemical Permit,CP/4082/0,2026-11-02,2026-11-02,2026-12-31,Completed (Approved),2026-11-04
@@ -1247,7 +1250,7 @@ Well Intervention,ENQUEST HEATHER LIMITED,WIA/2100,MAGNUS,211/12a,,,,,Chemical P
 Well Intervention,CHRYSAOR PETROLEUM COMPANY U.K. LIMITED,WIA/2094,JASMINE,30/07a,,,,,Chemical Permit,CP/4094/0,2026-11-12,2027-01-01,,Submitted,
 Well Intervention,CHRYSAOR PETROLEUM COMPANY U.K. LIMITED,WIA/2095,JADE,30/02c,,,,,Chemical Permit,CP/4095/0,2026-11-12,2027-01-01,,Submitted,
 Well Intervention,CHRYSAOR PETROLEUM COMPANY U.K. LIMITED,WIA/2093,JUDY,30/07a,,,,,Chemical Permit,CP/4096/0,2026-11-12,2027-01-01,,Submitted,
-Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2055,CLAIR-RIDGE [Part of CLAIR],206/08a,,,,,Chemical Permit,CP/4097/0,2026-11-12,2027-01-01,,Submitted,
+Well Intervention,BP EXPLORATION OPERATING COMPANY LIMITED,WIA/2055,CLAIR-RIDGE [Part of CLAIR],206/08a,,,,,Chemical Permit,CP/4097/0,2026-11-12,2027-01-01,2027-12-31,Completed (Approved),2026-12-03
 Well Intervention,APACHE NORTH SEA LIMITED,WIA/2110,FORTIES,21/10,,,,,Chemical Permit,CP/4098/0,2026-11-12,2027-01-01,,Submitted,
 Well Intervention,APACHE NORTH SEA LIMITED,WIA/2113,FORTIES,22/06a,,,,,Chemical Permit,CP/4099/0,2026-11-12,2027-01-01,,Submitted,
 Well Intervention,APACHE NORTH SEA LIMITED,WIA/2109,FORTIES,21/10a,,,,,Chemical Permit,CP/4100/0,2026-11-12,2027-01-01,,Submitted,
@@ -1276,7 +1279,7 @@ Production,SPIRIT ENERGY RESOURCES LIMITED,PRA/103,GROVE,49/10a,,,,,Chemical Per
 Production,SPIRIT ENERGY NORTH SEA LIMITED,PRA/107,,49/04a,,,,,Chemical Permit,CP/45/27,2026-05-01,2007-01-01,,Surrendered,2026-05-01
 Production,WINTERSHALL NOORDZEE B.V.,PRA/150,WINGATE,44/24b,,,,,Chemical Permit,CP/47/20,2026-11-18,2011-07-15,,Completed (Approved),2026-11-23
 Production,CNOOC PETROLEUM EUROPE LIMITED,PRA/101,BUZZARD,20/06a,,,,,Chemical Permit,CP/5/87,2026-09-09,2013-10-31,,Completed (Approved),2026-09-17
-Production,CNOOC PETROLEUM EUROPE LIMITED,PRA/101,BUZZARD,20/06a,,,,,Chemical Permit,CP/5/88,2026-11-11,2013-10-31,,Submitted,
+Production,CNOOC PETROLEUM EUROPE LIMITED,PRA/101,BUZZARD,20/06a,,,,,Chemical Permit,CP/5/88,2026-11-11,2013-10-31,,Completed (Approved),2026-12-03
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/141,ELGIN,22/30c,,,,,Chemical Permit,CP/52/64,2026-03-19,2013-11-05,,Completed (Approved),2026-03-25
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/141,ELGIN,22/30c,,,,,Chemical Permit,CP/52/65,2026-06-16,2013-11-05,,Completed (Approved),2026-06-19
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/141,ELGIN,22/30c,,,,,Chemical Permit,CP/52/66,2026-07-15,2013-11-05,,Completed (Approved),2026-07-21
@@ -1299,7 +1302,7 @@ Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/88,CLYDE,30/17,,,,,Chemica
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/88,CLYDE,30/17,,,,,Chemical Permit,CP/65/88,2026-06-01,1987-03-01,,Surrendered,2026-06-04
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Chemical Permit,CP/67/59,2026-02-26,1990-04-01,,Completed (Approved),2026-03-06
 Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Chemical Permit,CP/67/60,2026-08-13,1990-04-01,,Completed (Approved),2026-10-05
-Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Chemical Permit,CP/67/61,2026-11-06,1990-04-01,,Submitted,
+Production,NEO NEXT + ENERGY RESOURCES UK LIMITED,PRA/126,ARBROATH,22/17,,,,,Chemical Permit,CP/67/61,2026-11-06,1990-04-01,,Completed (Approved),2026-12-03
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/15,ALWYN NORTH,3/09a,,,,,Chemical Permit,CP/69/74,2026-01-28,2016-01-01,,Completed (Approved),2026-02-12
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/15,ALWYN NORTH,3/09a,,,,,Chemical Permit,CP/69/75,2026-03-27,2016-01-01,,Completed (Approved),2026-04-02
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/15,ALWYN NORTH,3/09a,,,,,Chemical Permit,CP/69/77,2026-06-23,2016-01-01,,Completed (Approved),2026-07-16
@@ -1382,7 +1385,7 @@ Drilling,ITHACA (NE) E&P LIMITED,DRA/1157,CYGNUS,44/12A,,Valaris Norway,,,EIA Di
 Drilling,ADURA OPERATIONS LIMITED,DRA/1174,PENGUIN WEST,211/13,,Stena Don,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2636/0,2026-02-02,2026-03-03,2026-10-31,Completed (Approved),2026-03-18
 Drilling,ADURA OPERATIONS LIMITED,DRA/1174,PENGUIN WEST,211/13,,Stena Don,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2636/1,2026-08-04,2026-03-03,2026-12-31,Completed (Approved),2026-08-14
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2637/0,2026-02-05,2026-06-01,2027-03-31,Completed (Approved),2026-04-22
-Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2637/1,2026-11-05,2026-06-01,,Submitted,
+Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2637/1,2026-11-05,2026-06-01,2027-03-31,Completed (Approved),2026-12-03
 Drilling,PERENCO UK LIMITED,DRA/1179,HOTON,48/7b,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2638/0,2026-02-06,2026-03-31,2026-06-30,Completed (Approved),2026-03-20
 Drilling,ADURA OPERATIONS LIMITED,DRA/1175,PENGUIN WEST,211/14,,Stena Don,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2641/0,2026-02-13,2026-04-01,2026-10-31,Completed (Approved),2026-04-02
 Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1177,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2642/0,2026-02-20,2026-03-20,2026-12-31,Completed (Approved),2026-03-30
@@ -1421,6 +1424,7 @@ Drilling,ADURA OPERATIONS LIMITED,DRA/1203,MARINER,9/11a,,,,,EIA Direction (Dire
 Drilling,ADURA OPERATIONS LIMITED,DRA/1207,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2679/0,2026-08-28,2026-10-08,2027-06-30,Completed (Approved),2026-10-07
 Drilling,ENQUEST HEATHER LIMITED,DRA/1210,MAGNUS,211/12,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2683/0,2026-09-11,2026-10-13,2027-03-31,Completed (Approved),2026-11-19
 Drilling,ADURA OPERATIONS LIMITED,DRA/1181,GANNET F,21/30,,Stena Don,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2684/0,2026-09-14,2026-11-01,2027-03-28,Completed (Approved),2026-11-12
+Drilling,ADURA OPERATIONS LIMITED,DRA/1181,GANNET F,21/30,,Stena Don,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2684/1,2026-12-02,2026-11-01,,Submitted,
 Drilling,NEO NEXT + ENERGY RESOURCES UK LIMITED,DRA/1191,CLAYMORE,14/19n,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2685/0,2026-09-18,2026-10-28,2027-03-31,Completed (Approved),2026-10-22
 Drilling,NEO NEXT + ENERGY RESOURCES UK LIMITED,DRA/1191,CLAYMORE,14/19n,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2685/1,2026-12-01,2026-10-28,,Submitted,
 Drilling,ADURA OPERATIONS LIMITED,DRA/1211,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2686/0,2026-09-18,2026-10-08,2027-06-30,Completed (Approved),2026-10-08
@@ -1428,7 +1432,7 @@ Drilling,ENQUEST HEATHER LIMITED,DRA/1201,MAGNUS,211/12,,,,,EIA Direction (Direc
 Drilling,PREMIER OIL UK LIMITED,DRA/1185,VARADERO,28/09a,,"Paul B. Loyd, Jnr",,,EIA Direction (Direction to Undertake Drilling Operations),DR/2690/0,2026-10-06,2026-12-01,2027-06-30,Completed (Approved),2026-11-23
 Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2691/0,2026-10-07,2026-11-11,2027-06-30,Completed (Approved),2026-11-05
 Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2691/1,2026-11-06,2026-11-11,2027-06-30,Completed (Approved),2026-11-26
-Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2691/2,2026-12-01,2026-11-11,,Submitted,
+Drilling,ADURA OPERATIONS LIMITED,DRA/1212,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2691/2,2026-12-01,2026-11-11,2027-06-30,Completed (Approved),2026-12-03
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1169,NEP Expansion – Phase 1,42/25,,Noble Intrepid,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2692/0,2026-10-09,2026-11-20,,Submitted,
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1213,CYGNUS,44/11,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2693/0,2026-10-15,2026-12-15,2027-08-31,Completed (Approved),2026-11-13
 Drilling,NEO NEXT+ ENERGY E&P UK LIMITED,DRA/1206,ELGIN,22/30c,,Shelf Drilling Fortress,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2694/0,2026-10-19,2026-11-18,2027-12-01,Completed (Approved),2026-11-16
@@ -1911,6 +1915,7 @@ Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2006,BUCHAN,21/01,,
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2006,BUCHAN,21/01,,Well-Safe Guardian,,,Marine Licence,ML/1465/1,2026-09-24,2026-05-05,2027-05-14,Completed (Approved),2026-09-25
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2006,BUCHAN,21/01,,Well-Safe Guardian,,,Marine Licence,ML/1465/2,2026-10-01,2026-05-05,2027-05-14,Completed (Approved),2026-10-02
 Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2006,BUCHAN,21/01,,Well-Safe Guardian,,,Marine Licence,ML/1465/3,2026-11-05,2026-05-05,2027-05-14,Completed (Approved),2026-11-19
+Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2006,BUCHAN,21/01,,Well-Safe Guardian,,,Marine Licence,ML/1465/4,2026-12-02,2026-05-05,,Submitted,
 Decommissioning,PREMIER OIL E&P UK LIMITED,DCA/285,BALMORAL,16/21a,,,,,Marine Licence,ML/1466/0,2026-04-08,2026-05-05,2026-12-31,Completed (Approved),2026-05-05
 Pipeline,PERENCO UK LIMITED,PLA/1202,,53/2a,53/2a,,PL3731,Production Flowline,Marine Licence,ML/1467/0,2026-04-10,2026-05-15,2026-11-30,Completed (Approved),2026-05-13
 Pipeline,PERENCO UK LIMITED,PLA/1202,,53/2a,53/2a,,PL3731,Production Flowline,Marine Licence,ML/1467/1,2026-06-02,2026-05-15,2026-11-30,Completed (Approved),2026-06-05
@@ -1944,7 +1949,7 @@ Decommissioning,SHELL U.K. LIMITED,DCA/286,CURLEW B + D,29/7,,,,,Marine Licence,
 Pipeline,ONE-DYAS UK LIMITED,PLA/1162,,49/25,52/3,,PL311,Production Flowline,Marine Licence,ML/1480/0,2026-04-30,2026-06-01,2026-12-31,Completed (Approved),2026-05-29
 Pipeline,ONE-DYAS UK LIMITED,PLA/1162,,49/25,52/3,,PL311,Production Flowline,Marine Licence,ML/1480/1,2026-07-17,2026-06-01,2026-12-31,Completed (Approved),2026-07-21
 Pipeline,ONE-DYAS UK LIMITED,PLA/1162,,49/25,52/3,,PL311,Production Flowline,Marine Licence,ML/1480/2,2026-08-26,2026-06-01,2026-12-31,Completed (Approved),2026-08-28
-Pipeline,ONE-DYAS UK LIMITED,PLA/1162,,49/25,52/3,,PL311,Production Flowline,Marine Licence,ML/1480/3,2026-12-02,2026-06-01,,Submitted,
+Pipeline,ONE-DYAS UK LIMITED,PLA/1162,,49/25,52/3,,PL311,Production Flowline,Marine Licence,ML/1480/3,2026-12-02,2026-06-01,2027-06-30,Completed (Approved),2026-12-03
 Well Intervention,WELL-SAFE SOLUTIONS LIMITED,WIA/2018,CLAIR,206/8,,Well-Safe Defender,,,Marine Licence,ML/1482/0,2026-05-08,2026-06-05,2026-07-31,Completed (Approved),2026-06-01
 Decommissioning,PETRODEC UK LIMITED,DCA/283,GARROW,42/25A,,,,,Marine Licence,ML/1483/0,2026-05-11,2026-06-15,2026-12-31,Completed (Approved),2026-06-08
 Pipeline,ENERGEAN UK LTD,PLA/1191,,42/25a,43/22a,,PL2161,Methanol Pipeline,Marine Licence,ML/1484/0,2026-05-11,2026-06-15,2026-12-31,Completed (Approved),2026-06-08
@@ -2271,7 +2276,7 @@ Pipeline,ADURA OPERATIONS LIMITED,PLA/1176,,23/22,23/22,,PL2858,Gas Lift Pipelin
 Pipeline,CNR INTERNATIONAL (U.K.) LIMITED,PLA/1131,,3/4a,3/4a,,PL921,Production Flowline,Oil Discharge Permit,OTP/1762/0,2026-02-03,2026-04-01,2026-12-31,Completed (Approved),2026-02-09
 Pipeline,CNR INTERNATIONAL (U.K.) LIMITED,PLA/1131,,3/4a,3/4a,,PL921,Production Flowline,Oil Discharge Permit,OTP/1762/1,2026-04-28,2026-04-01,2026-12-31,Completed (Approved),2026-04-29
 Pipeline,CNR INTERNATIONAL (U.K.) LIMITED,PLA/1131,,3/4a,3/4a,,PL921,Production Flowline,Oil Discharge Permit,OTP/1762/2,2026-07-03,2026-04-01,2026-12-31,Completed (Approved),2026-07-29
-Pipeline,CNR INTERNATIONAL (U.K.) LIMITED,PLA/1131,,3/4a,3/4a,,PL921,Production Flowline,Oil Discharge Permit,OTP/1762/3,2026-11-30,2026-04-01,,Submitted,
+Pipeline,CNR INTERNATIONAL (U.K.) LIMITED,PLA/1131,,3/4a,3/4a,,PL921,Production Flowline,Oil Discharge Permit,OTP/1762/3,2026-11-30,2026-04-01,2027-06-01,Completed (Approved),2026-12-03
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,Oil Discharge Permit,OTP/1763/0,2026-02-05,2026-05-01,2026-12-31,Completed (Approved),2026-02-26
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,Oil Discharge Permit,OTP/1763/1,2026-03-09,2026-07-01,2027-03-31,Completed (Approved),2026-03-11
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1149,CAPTAIN,13/22a,,,,,Oil Discharge Permit,OTP/1763/2,2026-04-17,2026-06-01,2027-03-31,Completed (Approved),2026-04-21
@@ -2455,6 +2460,7 @@ Drilling,ADURA OPERATIONS LIMITED,DRA/1183,MARINER,9/11a,,,,,Oil Discharge Permi
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1173,NEP - Phase 1; Endurance Store,42/25,,Noble Intrepid,,,Oil Discharge Permit,OTP/1900/0,2026-11-24,2027-01-10,2027-07-31,Completed (Approved),2026-11-25
 Decommissioning,TAQA BRATANI LIMITED,DCA/308,"SOUTH CORMORANT, PELICAN",211/26a,,,,,Oil Discharge Permit,OTP/1901/0,2026-12-01,2027-01-25,2027-12-31,Completed (Approved),2026-12-02
 Drilling,ADURA OPERATIONS LIMITED,DRA/1189,ROSEBANK,213/27a,,Deepsea Atlantic,,,Oil Discharge Permit,OTP/1902/0,2026-12-02,2027-01-29,,Submitted,
+Well Intervention,NEO NEXT + ENERGY RESOURCES UK LIMITED,WIA/2076,AUK,30/16,,Havila Phoenix,,,Oil Discharge Permit,OTP/1903/0,2026-12-02,2027-01-07,,Submitted,
 Pipeline,NET ZERO NORTH SEA STORAGE LIMITED,PLA/1120,,40/15,42/25,,PL6549,Export Pipeline,"EIA Direction (Screening direction for a pipeline, where the pipeline is for the transport of oil, or gas, or chemicals or for the transport of carbon dioxide for the purpose of geological storage, or for the purpose of providing power or fuel)",PL/2543/2,2026-02-13,2025-12-15,2028-03-31,Completed (Approved),2026-05-21
 Pipeline,NET ZERO NORTH SEA STORAGE LIMITED,PLA/1120,,40/15,42/25,,PL6549,Export Pipeline,"EIA Direction (Screening direction for a pipeline, where the pipeline is for the transport of oil, or gas, or chemicals or for the transport of carbon dioxide for the purpose of geological storage, or for the purpose of providing power or fuel)",PL/2543/3,2026-08-13,2025-12-15,2028-03-31,Completed (Approved),2026-08-20
 Pipeline,NET ZERO NORTH SEA STORAGE LIMITED,PLA/1120,,40/15,42/25,,PL6549,Export Pipeline,"EIA Direction (Screening direction for a pipeline, where the pipeline is for the transport of oil, or gas, or chemicals or for the transport of carbon dioxide for the purpose of geological storage, or for the purpose of providing power or fuel)",PL/2543/4,2026-08-27,2025-12-15,2028-03-31,Completed (Approved),2026-09-04
@@ -2500,6 +2506,7 @@ Production,ADURA OPERATIONS LIMITED,PRA/356,GANNET A,21/25,,,,,Offshore Combusti
 Production,ADURA OPERATIONS LIMITED,PRA/358,PENGUIN WEST,211/13,,,,,Offshore Combustion Installation Permit,PPC/119/1,2026-01-30,2025-12-01,,Submitted,
 Production,ADURA OPERATIONS LIMITED,PRA/355,SHEARWATER,22/30,,,,,Offshore Combustion Installation Permit,PPC/122/1,2026-04-30,2025-12-01,,Completed (Approved),2026-05-14
 Production,ADURA OPERATIONS LIMITED,PRA/355,SHEARWATER,22/30,,,,,Offshore Combustion Installation Permit,PPC/122/2,2026-10-08,2025-12-01,,Completed (Approved),2026-11-23
+Production,ADURA OPERATIONS LIMITED,PRA/355,SHEARWATER,22/30,,,,,Offshore Combustion Installation Permit,PPC/122/3,2026-12-03,2025-12-01,,Submitted,
 Production,GOLAR-NOR (UK) LIMITED,PRA/352,ROSEBANK,205/2a,,,,,Offshore Combustion Installation Permit,PPC/123/0,2026-01-05,2026-04-15,,Completed (Approved),2026-05-22
 Production,GOLAR-NOR (UK) LIMITED,PRA/352,ROSEBANK,205/2a,,,,,Offshore Combustion Installation Permit,PPC/123/1,2026-11-13,2026-04-15,,Completed (Approved),2026-11-19
 Production,CHRYSAOR (U.K.) BRITANNIA LIMITED,PRA/33,BRITANNIA,16/26,,,,,Offshore Combustion Installation Permit,PPC/13/13,2026-03-31,2015-05-25,,Submitted,
@@ -2518,7 +2525,7 @@ Production,CNOOC PETROLEUM EUROPE LIMITED,PRA/32,SCOTT,15/22a,,,,,Offshore Combu
 Production,CNOOC PETROLEUM EUROPE LIMITED,PRA/32,SCOTT,15/22a,,,,,Offshore Combustion Installation Permit,PPC/28/20,2026-11-16,2015-07-02,,Submitted,
 Production,CNR INTERNATIONAL (U.K.) LIMITED,PRA/66,NINIAN,3/03,,,,,Offshore Combustion Installation Permit,PPC/38/11,2026-04-09,2015-06-30,,Completed (Approved),2026-05-08
 Production,CNR INTERNATIONAL (U.K.) LIMITED,PRA/66,NINIAN,3/03,,,,,Offshore Combustion Installation Permit,PPC/38/12,2026-10-07,2015-06-30,,Completed (Approved),2026-10-28
-Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Offshore Combustion Installation Permit,PPC/47/10,2026-11-30,2015-10-20,,Submitted,
+Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Offshore Combustion Installation Permit,PPC/47/10,2026-11-30,2015-10-20,,Decision,
 Production,ITHACA OIL AND GAS LIMITED,PRA/131,ALBA,16/26,,,,,Offshore Combustion Installation Permit,PPC/47/9,2026-07-06,2015-10-20,,Completed (Approved),2026-09-22
 Production,CHRYSAOR PETROLEUM COMPANY U.K. LIMITED,PRA/35,JUDY,30/07a,,,,,Offshore Combustion Installation Permit,PPC/49/10,2026-04-17,2015-08-28,,Completed (Approved),2026-06-29
 Production,NEO NEXT+ ENERGY E&P UK LIMITED,PRA/15,ALWYN NORTH,3/09a,,,,,Offshore Combustion Installation Permit,PPC/5/9,2026-08-05,2015-03-31,,Completed (Approved),2026-10-22
