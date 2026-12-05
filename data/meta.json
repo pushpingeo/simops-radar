@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -65,7 +65,7 @@
   ],
   [
    "TAQA",
-   55
+   57
   ],
   [
    "Apache",
@@ -80,12 +80,12 @@
    42
   ],
   [
-   "INEOS",
+   "CNR International",
    38
   ],
   [
-   "CNR International",
-   37
+   "INEOS",
+   38
   ],
   [
    "EnQuest",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2599,
-  "pairs": 10815,
+  "activities": 2602,
+  "pairs": 10819,
   "blocks": 912
  }
 }
