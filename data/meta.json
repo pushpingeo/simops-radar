@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -21,7 +21,7 @@
   ],
   [
    "Harbour Energy",
-   295
+   296
   ],
   [
    "NEO NEXT",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2602,
-  "pairs": 10819,
+  "activities": 2603,
+  "pairs": 10806,
   "blocks": 912
  }
 }
