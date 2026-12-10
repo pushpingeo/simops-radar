@@ -43,8 +43,8 @@ Drilling,SHELL U.K. LIMITED,DRA/1063,PENGUIN A {PENGUIN WEST},211/13,,Stena Don,
 Pipeline,BP EXPLORATION OPERATING COMPANY LIMITED,PLA/1083,,204/20a,204/20a,,PL6491,Infield Pipeline,Consent to Locate a Pipeline or Cable System,CL/1478/2,2025-03-21,2024-09-01,,Completed (Approved),2025-03-24
 Pipeline,BP EXPLORATION OPERATING COMPANY LIMITED,PLA/1083,,204/20a,204/20a,,PL6491,Infield Pipeline,Consent to Locate a Pipeline or Cable System,CL/1478/3,2025-04-01,2024-09-01,,Completed (Approved),2025-04-09
 Drilling,CHRYSAOR PRODUCTION (U.K.) LIMITED,DRA/1074,BRODGAR,21/03a,,"Paul B. Loyd, Jnr",,,Consent to Locate a Mobile Installation,CL/1485/1,2025-03-03,2024-10-01,2025-05-31,Completed (Approved),2025-03-05
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,Consent to Locate a Permanent/Fixed Structure,CL/1496/1,2025-01-29,2024-12-01,,Completed (Approved),2025-02-07
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,Consent to Locate a Permanent/Fixed Structure,CL/1496/2,2025-03-17,2024-12-01,,Completed (Approved),2025-03-20
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,Consent to Locate a Permanent/Fixed Structure,CL/1496/1,2025-01-29,2024-12-01,,Completed (Approved),2025-02-07
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,Consent to Locate a Permanent/Fixed Structure,CL/1496/2,2025-03-17,2024-12-01,,Completed (Approved),2025-03-20
 Well Intervention,TAQA BRATANI LIMITED,WIA/1725,SOUTH CORMORANT,211/26a3,,Ocean Patriot,,,Consent to Locate a Mobile Installation,CL/1499/1,2025-06-23,2024-11-20,2025-06-30,Completed (Approved),2025-06-24
 Production,PETRODEC UK LIMITED,PRA/332,WENLOCK,49/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1502/1,2025-03-12,2007-01-01,,Completed (Approved),2025-04-11
 Production,PETRODEC UK LIMITED,PRA/332,WENLOCK,49/12a,,,,,Consent to Locate a Permanent/Fixed Installation,CL/1502/3,2025-07-28,2007-01-01,,Completed (Approved),2025-08-14
@@ -626,7 +626,7 @@ Drilling,CHRYSAOR PRODUCTION (U.K.) LIMITED,DRA/1074,BRODGAR,21/03a,,"Paul B. Lo
 Pipeline,SHELL U.K. LIMITED,PLA/1086,,211/13,211/14,,PL6510,Infield Pipeline System (Pipelines / Umbilicals / Cables),Chemical Permit,CP/3450/3,2025-09-02,2024-09-15,2025-12-31,Completed (Approved),2025-09-04
 Pipeline,SHELL U.K. LIMITED,PLA/1086,,211/13,211/14,,PL6510,Infield Pipeline System (Pipelines / Umbilicals / Cables),Chemical Permit,CP/3450/4,2025-10-01,2024-09-15,2025-12-31,Completed (Approved),2025-10-06
 Pipeline,SHELL U.K. LIMITED,PLA/1086,,211/13,211/14,,PL6510,Infield Pipeline System (Pipelines / Umbilicals / Cables),Chemical Permit,CP/3450/5,2025-10-13,2024-09-15,2025-12-31,Completed (Approved),2025-10-13
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,Chemical Permit,CP/3451/2,2025-01-16,2024-10-20,2025-04-01,Completed (Approved),2025-01-20
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,Chemical Permit,CP/3451/2,2025-01-16,2024-10-20,2025-04-01,Completed (Approved),2025-01-20
 Drilling,NEO NEXT + ENERGY RESOURCES UK LIMITED,DRA/1075,CLAYMORE,14/19n,,,,,Chemical Permit,CP/3452/1,2025-03-04,2024-10-01,2025-07-31,Completed (Approved),2025-03-24
 Well Intervention,PERENCO UK LIMITED,WIA/1711,RAVENSPURN N[pt.of RAVENSPURN],42/30a,,Haeva,,,Chemical Permit,CP/3456/5,2025-01-16,2024-09-19,2025-03-31,Completed (Approved),2025-01-21
 Well Intervention,PERENCO UK LIMITED,WIA/1711,RAVENSPURN N[pt.of RAVENSPURN],42/30a,,Haeva,,,Chemical Permit,CP/3456/7,2025-03-25,2024-09-19,2025-04-30,Completed (Approved),2025-03-27
@@ -1496,9 +1496,9 @@ Drilling,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,DRA/1032,CULZEAN,22/25a,,Vala
 Drilling,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,DRA/1032,CULZEAN,22/25a,,Valaris Stavanger,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2487/6,2025-10-07,2024-09-20,2025-12-31,Completed (Approved),2025-10-21
 Drilling,NEO NEXT+ ENERGY E&P NORTH SEA UK LIMITED,DRA/1032,CULZEAN,22/25a,,Valaris Stavanger,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2487/7,2025-12-17,2024-09-20,2026-01-31,Completed (Approved),2025-12-19
 Drilling,CHRYSAOR PRODUCTION (U.K.) LIMITED,DRA/1074,BRODGAR,21/03a,,"Paul B. Loyd, Jnr",,,EIA Direction (Direction to Undertake Drilling Operations),DR/2491/2,2025-03-03,2024-10-01,2025-05-31,Completed (Approved),2025-03-05
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/3,2025-02-27,2024-10-20,2025-04-01,Completed (Approved),2025-02-27
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/4,2025-03-19,2024-10-20,2025-06-01,Completed (Approved),2025-03-20
-Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Noble Resilient,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/5,2025-05-07,2024-10-20,2025-06-30,Completed (Approved),2025-05-08
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/3,2025-02-27,2024-10-20,2025-04-01,Completed (Approved),2025-02-27
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/4,2025-03-19,2024-10-20,2025-06-01,Completed (Approved),2025-03-20
+Drilling,PETROGAS NORTH SEA LIMITED,DRA/1065,Abbey,47/3i,,Borr Joro,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2494/5,2025-05-07,2024-10-20,2025-06-30,Completed (Approved),2025-05-08
 Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1082,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2498/1,2025-03-12,2024-10-29,2026-02-01,Completed (Approved),2025-03-13
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1093,CYGNUS,44/12a,,Valaris Norway,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2500/3,2025-03-11,2025-02-24,2025-12-31,Completed (Approved),2025-03-25
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1093,CYGNUS,44/12a,,Valaris Norway,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2500/4,2025-04-14,2025-02-24,2025-12-31,Completed (Rejected),2025-04-29
