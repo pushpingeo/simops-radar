@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -326,7 +326,7 @@
  ],
  "counts": {
   "activities": 2606,
-  "pairs": 10834,
+  "pairs": 10838,
   "blocks": 912
  }
 }
