@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -53,7 +53,7 @@
   ],
   [
    "CNOOC",
-   79
+   80
   ],
   [
    "CB&I Asset Solutions",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2606,
-  "pairs": 10847,
+  "activities": 2607,
+  "pairs": 10848,
   "blocks": 912
  }
 }
