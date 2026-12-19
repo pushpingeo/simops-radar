@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -29,7 +29,7 @@
   ],
   [
    "Perenco",
-   237
+   236
   ],
   [
    "BP",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2607,
-  "pairs": 10847,
+  "activities": 2606,
+  "pairs": 10844,
   "blocks": 912
  }
 }
