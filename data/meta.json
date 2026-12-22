@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -21,7 +21,7 @@
   ],
   [
    "Harbour Energy",
-   296
+   297
   ],
   [
    "NEO NEXT",
@@ -29,11 +29,11 @@
   ],
   [
    "Perenco",
-   236
+   237
   ],
   [
    "BP",
-   187
+   188
   ],
   [
    "Eni",
@@ -97,7 +97,7 @@
   ],
   [
    "Northern Endurance (NZNS)",
-   21
+   22
   ],
   [
    "CGG",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2606,
-  "pairs": 10844,
+  "activities": 2610,
+  "pairs": 10869,
   "blocks": 912
  }
 }
