@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -17,7 +17,7 @@
  "operators": [
   [
    "Shell",
-   414
+   415
   ],
   [
    "Harbour Energy",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2610,
-  "pairs": 10871,
+  "activities": 2611,
+  "pairs": 10883,
   "blocks": 912
  }
 }
