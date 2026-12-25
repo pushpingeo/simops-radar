@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "trackingSince": "2026-11-14",
  "notifyDays": 30,
  "maxNotice": 90,
@@ -37,7 +37,7 @@
   ],
   [
    "Eni",
-   163
+   165
   ],
   [
    "Equinor",
@@ -325,8 +325,8 @@
   ]
  ],
  "counts": {
-  "activities": 2611,
-  "pairs": 10883,
+  "activities": 2613,
+  "pairs": 10907,
   "blocks": 912
  }
 }
