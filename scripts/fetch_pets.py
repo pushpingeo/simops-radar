@@ -7,6 +7,9 @@ browser through the same two steps. Once a day, two files, is the intended use.
 Usage: python scripts/fetch_pets.py <out folder> [year ...]
        With no years: the current year, plus the previous one (late applications and
        status changes still land in last year's file early in the new year).
+       PETS can be slow to add a new year to its dropdown, so through January a missing
+       current year is skipped with a warning. After that, or for a year you ask for by
+       name, a missing year is an error.
 On failure it leaves a screenshot and the page HTML in fetch-debug/.
 """
 import sys, os, asyncio, datetime
@@ -16,6 +19,10 @@ from playwright.async_api import async_playwright
 URL = os.environ.get("PETS_URL", "https://itportal.energysecurity.gov.uk/eng/fox/beis/PETS_EXTERNAL_PUBLICATION/main")
 DEBUG = "fetch-debug"
 UA = "SIMOPS-Radar/1.0 (+https://github.com/pushpingeo/simops-radar; daily, two files)"
+
+
+class YearNotListed(Exception):
+    """The portal loaded, but its dropdown does not offer this year."""
 
 
 async def wait_for_year(page, year, timeout=90):
@@ -40,6 +47,12 @@ async def fetch_year(browser, year, out):
         await page.goto(URL, wait_until="domcontentloaded", timeout=90_000)
         select = page.locator("select").first
         await select.wait_for(timeout=60_000)
+        listed = [t.strip() for t in await select.locator("option").all_text_contents()]
+        if str(year) not in listed:
+            # require last year to be there, so a half-loaded or changed page isn't mistaken for a late new year
+            if str(year - 1) in listed:
+                raise YearNotListed(f"{year} is not in the PETS year dropdown (latest is {max(t for t in listed if t.isdigit())})")
+            raise RuntimeError(f"year dropdown has unexpected options {listed}")
         current = await select.evaluate("s => s.options[s.selectedIndex]?.text")
         if current != str(year):
             # choosing a year posts the form back; wait until the reloaded page shows that year
@@ -70,7 +83,10 @@ async def fetch_year(browser, year, out):
 
 async def main():
     out = sys.argv[1]
-    years = [int(y) for y in sys.argv[2:]] or [datetime.date.today().year, datetime.date.today().year - 1]
+    today = datetime.date.today()
+    asked = [int(y) for y in sys.argv[2:]]
+    years = asked or [today.year, today.year - 1]
+    may_be_missing = today.year if not asked and today.month == 1 else None
     os.makedirs(out, exist_ok=True)
     async with async_playwright() as p:
         browser = await p.chromium.launch()
@@ -80,6 +96,13 @@ async def main():
                 try:
                     await fetch_year(browser, y, out)
                     break
+                except YearNotListed as e:
+                    if y == may_be_missing:
+                        print(f"::warning::{e}; skipping it for now")
+                    else:
+                        print(f"{y}: {e}", file=sys.stderr)
+                        failed.append(y)
+                    break  # the page loaded fine, so trying again won't help
                 except Exception as e:
                     print(f"{y}: attempt {attempt} failed: {e}", file=sys.stderr)
                     if attempt == 2:
