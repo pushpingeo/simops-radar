@@ -920,7 +920,7 @@ Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,
 Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3903/4,2026-08-21,2026-03-06,2026-12-31,Completed (Approved),2026-09-22
 Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3903/5,2026-11-18,2026-03-06,2027-03-31,Completed (Approved),2026-11-19
 Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3903/6,2026-12-02,2026-03-06,2027-03-31,Completed (Approved),2026-12-02
-Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3903/7,2026-12-17,2026-03-06,,Submitted,
+Drilling,ADURA OPERATIONS LIMITED,DRA/1159,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3903/7,2026-12-17,2026-03-06,2027-03-31,Completed (Approved),2026-12-31
 Drilling,ADURA OPERATIONS LIMITED,DRA/1178,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3904/0,2026-01-27,2026-03-06,2026-12-31,Completed (Approved),2026-03-23
 Drilling,ADURA OPERATIONS LIMITED,DRA/1178,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3904/1,2026-04-21,2026-03-06,2026-12-31,Completed (Approved),2026-04-28
 Drilling,ADURA OPERATIONS LIMITED,DRA/1178,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/3904/2,2026-07-07,2026-03-06,2026-12-31,Completed (Approved),2026-07-20
@@ -1326,7 +1326,7 @@ Well Intervention,SHELL U.K. LIMITED,WIA/2131,LEMAN [SHELL][pt. of LEMAN],49/26,
 Well Intervention,ADURA OPERATIONS LIMITED,WIA/2116,MARINER,9/11a,,,,,Chemical Permit,CP/4114/0,2026-11-13,2027-01-01,2027-12-31,Completed (Approved),2026-12-21
 Well Intervention,APACHE BERYL I LIMITED,WIA/2108,BERYL,9/13,,,,,Chemical Permit,CP/4115/0,2026-11-13,2027-01-01,2027-12-31,Completed (Approved),2026-12-16
 Production,SHELL U.K. LIMITED,PRA/376,CORVETTE,49/19,,,,,Chemical Permit,CP/4116/0,2026-11-13,2022-08-26,,Completed (Approved),2026-12-17
-Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1202,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,Chemical Permit,CP/4117/0,2026-11-19,2027-01-01,,Submitted,
+Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1202,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,Chemical Permit,CP/4117/0,2026-11-19,2027-01-01,2027-10-01,Completed (Approved),2026-12-31
 Drilling,ADURA OPERATIONS LIMITED,DRA/1209,ROSEBANK,213/27a,,Deepsea Atlantic,,,Chemical Permit,CP/4118/0,2026-11-23,2026-12-22,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1173,NEP - Phase 1; Endurance Store,42/25,,Noble Intrepid,,,Chemical Permit,CP/4119/0,2026-11-24,2027-01-10,,Submitted,
 Decommissioning,TAQA BRATANI LIMITED,DCA/308,"SOUTH CORMORANT, PELICAN",211/26a,,,,,Chemical Permit,CP/4120/0,2026-12-01,2027-01-25,,Submitted,
@@ -1511,8 +1511,9 @@ Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1169,NEP Expansion – Phase 1,4
 Drilling,ITHACA (NE) E&P LIMITED,DRA/1213,CYGNUS,44/11,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2693/0,2026-10-15,2026-12-15,2027-08-31,Completed (Approved),2026-11-13
 Drilling,NEO NEXT+ ENERGY E&P UK LIMITED,DRA/1206,ELGIN,22/30c,,Shelf Drilling Fortress,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2694/0,2026-10-19,2026-11-18,2027-12-01,Completed (Approved),2026-11-16
 Drilling,ADURA OPERATIONS LIMITED,DRA/1215,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2696/0,2026-10-27,2026-12-02,2027-06-30,Completed (Approved),2026-11-26
+Drilling,ADURA OPERATIONS LIMITED,DRA/1215,MARINER,9/11a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2696/3,2026-12-31,2026-12-02,2027-06-30,Completed (Approved),2026-12-31
 Drilling,ITHACA ENERGY (UK) LIMITED,DRA/1214,CAPTAIN,13/22a,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2697/0,2026-11-05,2026-12-19,2027-08-31,Completed (Approved),2026-12-10
-Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1202,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2698/0,2026-11-19,2027-01-01,,Submitted,
+Drilling,BP EXPLORATION OPERATING COMPANY LIMITED,DRA/1202,CLAIR-RIDGE [Part of CLAIR],206/08,,,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2698/0,2026-11-19,2027-01-01,2027-10-01,Completed (Approved),2026-12-31
 Drilling,ADURA OPERATIONS LIMITED,DRA/1209,ROSEBANK,213/27a,,Deepsea Atlantic,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2699/0,2026-11-20,2026-12-22,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1173,NEP - Phase 1; Endurance Store,42/25,,Noble Intrepid,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2700/0,2026-11-24,2027-01-10,,Submitted,
 Drilling,NET ZERO NORTH SEA STORAGE LIMITED,DRA/1172,NEP - Phase 1,42/25,,Noble Intrepid,,,EIA Direction (Direction to Undertake Drilling Operations),DR/2704/0,2026-12-18,2027-03-11,,Submitted,
